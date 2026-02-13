@@ -1,0 +1,168 @@
+{
+  "names": {
+    "sender": "MAYIL",
+    "receiver": "ARUNA"
+  },
+  "theme": {
+    "primaryColor": "#ff7ab2",
+    "secondaryColor": "#ff4d8d",
+    "accentColor": "#ffc0cb",
+    "fontFamily": "Arial, sans-serif"
+  },
+  "content": {
+    "title": "Will you be my Valentine?",
+    "subtitle": "Choose wisely. (The \"No\" button is... shy.)",
+    "yesButtonText": "YES ❤️",
+    "noButtonText": "NO 💔",
+    "successMessage": "💖 PAPAAA!!! 💖",
+    "successSubtitle": "You are the best. I love you ❤️😘",
+    "giftsTitle": "💝 Your Valentine Gifts 💝",
+    "giftsSubtitle": "Click here for the Valentine gifts, Pukki",
+    "songsTitle": "Songs that remind of you!🎵",
+    "photosTitle": "Every moments with you are the best!📸",
+    "letterTitle": "To the girl I Love most!❤️",
+    "prosConsTitle": "Why You Should Choose me as Your Valentine ❤️",
+    "prosConsSubtitle": "Nothing!!!!"
+  },
+  "media": {
+    "mainBearGif": "/public/assets/cute-bear.gif",
+    "musicBearGif": "/public/assets/music-bear.gif",
+    "comfortBearGif": "/public/assets/comfort-bear.gif",
+    "kissBearGif": "/public/assets/kiss-bears.gif",
+    "photoBearGif": "/public/assets/photo-bear.gif",
+    "loveYouBearGif": "/public/assets/love-you-bear.gif",
+    "childGif": "/public/assets/child.gif",
+    "roseBearGif": "/public/assets/rose-bear.gif",
+    "cookBearGif": "/public/assets/cook-bear.gif",
+    "kissSingleBearGif": "/public/assets/kiss-bear.gif",
+    "leftButton": "/public/assets/left-button.png",
+    "rightButton": "/public/assets/right-button.png",
+    "envelopeSeal": "❤️"
+  },
+  "gifts": {
+    "gift1": "/public/assets/gift/gift1.jpg",
+    "gift2": "/public/assets/gift/gift2.jpg", 
+    "gift3": "/public/assets/gift/gift3.jpg"
+  },
+  "couplePhotos": [
+    {
+      "image": "/public/assets/couple_photo/couple_photo_1.jpg",
+      "caption": "Our first special moment together"
+    },
+    {
+      "image": "/public/assets/couple_photo/couple_photo_2.jpg", 
+      "caption": "Cooking memories together"
+    },
+    {
+      "image": "/public/assets/couple_photo/couple_photo_3.jpg",
+      "caption": "Our favorite romantic moments"
+    },
+    {
+      "image": "/public/assets/couple_photo/couple_photo_4.jpg",
+      "caption": "When you made me smile like this"
+    },
+    {
+      "image": "/public/assets/couple_photo/couple_photo_5.jpg",
+      "caption": "Our heart-to-heart talks"
+    },
+    {
+      "image": "/public/assets/couple_photo/couple_photo_6.jpg",
+      "caption": "Being with you is enough"
+    }
+  ],
+  "prosCons": [
+    {
+      "gif": "/public/assets/cook-bear.gif",
+      "text": "I'll be there for you 🍳"
+    },
+    {
+      "gif": "/public/assets/comfort-bear.gif", 
+      "text": "I can give you so much love"
+    },
+    {
+      "gif": "/public/assets/cute-bear.gif",
+      "text": "I'll care and listen you"
+    },
+    {
+      "gif": "/public/assets/kiss-bears.gif",
+      "text": "Unlimited hugs & kisses\n(non-negotiable 😏)"
+    },
+    {
+      "gif": "/public/assets/photo-bear.gif",
+      "text": "I'll cook varieties of food for you 📸"
+    },
+    {
+      "gif": "/public/assets/music-bear.gif",
+      "text": "Live singing performances… just for you 🎶😉"
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "title": "Minnalgal Koothaadum",
+      "duration": "06:49",
+      "album": "Pollathavan",
+      "artist": "GV Prakash",
+      "cover": "/public/assets/album-covers/MinnalgalKoothaadum.jpg",
+      "audio": "/public/assets/songs/MinnalgalKoothaadum.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Yaarum illa",
+      "duration": "03:25", 
+      "album": "Naanae Varuven",
+      "artist": "Yuvan",
+      "cover": "/public/assets/album-covers/Yaarumilla.jpg",
+      "audio": "/public/assets/songs/Yaarumilla.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Aval",
+      "duration": "04:26",
+      "album": "Manithan",
+      "artist": "Santhosh Narayanan",
+      "cover": "/public/assets/album-covers/Aval.jpg",
+      "audio": "/public/assets/songs/Aval.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Kathaigalai Pesum",
+      "duration": "05:24",
+      "album": "Angadi Theru",
+      "artist": "GV Prakash",
+      "cover": "/public/assets/album-covers/KathaigalaiPesum.jpg",
+      "audio": "/public/assets/songs/KathaigalaiPesum.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Life of Pazham",
+      "duration": "03:54",
+      "album": "Thiruchitramblam",
+      "artist": "Yuvan",
+      "cover": "/public/assets/album-covers/LifeofPazham.jpg",
+      "audio": "/public/assets/songs/LifeofPazham.mp3"
+    }
+  ],
+  "letter": {
+    "title": "My love Pukki,",
+    "content": [
+      "I fell for you in a way I never expected, and now every day feels brighter just because you're in it.",
+      "Loving you comes so naturally. It's in your smile, your laugh, and the comfort I feel whenever I'm with you.",
+      "You are my favorite part of every moment, and the best thing that ever happened to me."
+    ],
+    "signature": "Forever yours,\nMayil"
+  },
+  "navigation": {
+    "backToLove": "Back to Love",
+    "backToGifts": "Back to Gifts",
+    "backToPhotos": "Back to Photos",
+    "backToSongs": "Back to Songs",
+    "backToLetter": "Back to Letter"
+  },
+  "tooltips": {
+    "previous": "Previous",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause"
+  }
+}
